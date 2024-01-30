@@ -1,6 +1,6 @@
 # Demos
 
-## Demo 1
+## Demo 1 - CAN Soc
 
 ## Demo 2
 
