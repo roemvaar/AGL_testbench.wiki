@@ -33,13 +33,6 @@ $ cd src
 $ python3 j1939_to_viss.py
 ```
 
-3. Open another terminal (terminal 2) and send the CAN dump (log) file
-using
-
-```
-$ canplayer -I candump-2023-08-26_131227.log
-```
-
 Wait until the script finish setting up, i.e., the following message is
 displayed: `Configuration done... ready to handle CAN messages!`
 
