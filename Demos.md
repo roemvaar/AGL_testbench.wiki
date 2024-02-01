@@ -4,6 +4,21 @@
 
 ![demo1_connect](https://github.com/roemvaar/AGL_testbench/assets/20572328/6d2f65ad-9956-4dd2-b08f-6c3028c19067)
 
+1. Connect to the AGL testbench using SSH
+
+2. Open a terminal (terminal 1) and run the candump tool
+
+```
+$ candump can1
+```
+
+3. Open another terminal (terminal 2) and send the CAN dump (log) file
+using
+
+```
+$ canplayer -I candump-2023-08-26_131227.log
+```
+
 ## Demo 2 - Display Truck Data on Dashboard GUI
 
 ![demo2_truck_data](https://github.com/roemvaar/AGL_testbench/assets/20572328/5fcf7cd7-8fb8-4085-beb9-9a7ad6cab446)
@@ -16,6 +31,13 @@ script
 ```
 $ cd src
 $ python3 j1939_to_viss.py
+```
+
+3. Open another terminal (terminal 2) and send the CAN dump (log) file
+using
+
+```
+$ canplayer -I candump-2023-08-26_131227.log
 ```
 
 Wait until the script finish setting up, i.e., the following message is
