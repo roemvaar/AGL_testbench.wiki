@@ -35,6 +35,7 @@ Use `dmesg | tail` to check if the computer detected the adapter correctly.
 $ sudo modprobe can
 $ sudo ip link set can0 type can bitrate 250000
 $ sudo ip link set up can0
+```
 
 3. Plug the other Kvaser adapter to the RPi4 and the CAN bus terminal. The RPi4
 should automatically setup the `can0` network after the Kvaser is plugged in,
