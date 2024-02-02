@@ -9,7 +9,7 @@ different ways to do it.
 ### Connect using SSH
 
 ```
-ssh root@192.168.1.119
+ssh root@<ip_address>
 ```
 
 You can confirm that you are connected correctly using `uname -a` and
