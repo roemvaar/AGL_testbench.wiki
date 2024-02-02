@@ -41,7 +41,7 @@ should automatically setup the `can0` network after the Kvaser is plugged in,
 if that's not the case follow the same instructions on step 3 on the RPi4
 terminal.
 
-X. Send CAN messages from the computer and make sure that you received it on the RPi4.
+4. Send CAN messages from the computer and make sure that you received it on the RPi4.
 
 Computer terminal:
 
