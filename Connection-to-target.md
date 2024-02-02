@@ -32,9 +32,14 @@ Use `dmesg | tail` to check if the computer detected the adapter correctly.
 2. Setup `can0` network on the computer. Check if `can0` is setup using `ifconfig`, if you don't see the network, then do the following:
 
 ```
+$ sudo modprobe can
+$ sudo ip link set can0 type can bitrate 250000
+$ sudo ip link set up can0
 
-
-
+3. Plug the other Kvaser adapter to the RPi4 and the CAN bus terminal. The RPi4
+should automatically setup the `can0` network after the Kvaser is plugged in,
+if that's not the case follow the same instructions on step 3 on the RPi4
+terminal.
 
 X. Send CAN messages from the computer and make sure that you received it on the RPi4.
 
@@ -50,4 +55,5 @@ RPi4 terminal (use SSH to connect to the Pi):
 $ candump can0
 ```
 
-You should see the incoming message on the RPi4 terminal.
+You should see the incoming message on the RPi4 terminal. More info can be
+found [here](https://elinux.org/Bringing_CAN_interface_up).
