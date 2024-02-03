@@ -37,10 +37,3 @@ $ ./can_tx
 $ candump vcan0
 ```
 
-## CAN / J1939
-
-* https://www.csselectronics.com/pages/dbc-editor-can-bus-database
-
-* Some scripts need a J1939 dbc on the `j1939` directory.
-This dbc file can't be hosted on GitHub because of licensing.
-
