@@ -14,6 +14,10 @@ $ sudo ip link set up vcan0
 
 [Reference](https://stackoverflow.com/questions/21022749/how-to-create-virtual-can-port-on-linux-c)
 
+```
+sudo ip -details link show can0
+```
+
 ## Replay CAN truck data
 
 Terminal 1:
