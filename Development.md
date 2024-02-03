@@ -41,3 +41,11 @@ and vice versa, instructions [here](https://unix.stackexchange.com/questions/188
 ## Remote development
 
 After we get a connection, we can start performing
+
+## Copy files to and from target
+
+For development, I usually do an ssh connection using VSCode.
+
+Also, `scp` can be used to copy files from the host to the target
+and vice versa, instructions [here](https://unix.stackexchange.com/questions/188285/how-to-copy-a-file-from-a-remote-server-to-a-local-machine).
+
