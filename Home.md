@@ -1,4 +1,4 @@
-# AGL_testbench
+# AGL Testbench
 
 ## Motivation
 
