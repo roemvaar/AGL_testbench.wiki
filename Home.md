@@ -11,10 +11,6 @@
 * Standardized testbed sharable with the research and industry community
 
 
-# CAN-examples
-
-CAN Examples repository
-
 ## vcan
 
 If you get the following error `Bind: no such device`,
